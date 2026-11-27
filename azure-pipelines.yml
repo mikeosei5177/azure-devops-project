@@ -29,5 +29,5 @@ stages:
     - task: KubernetesManifest@1
       inputs:
         action: deploy
-        kubernetesServiceConnection: 'mikepaks-default'
+        kubernetesServiceConnection: 'mikeaks-default'
         manifests: k8s-deployment.yaml
